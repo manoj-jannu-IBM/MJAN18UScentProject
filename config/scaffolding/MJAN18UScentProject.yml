@@ -8,10 +8,22 @@ packages:
   gitUsername: manoj-jannu-IBM
   gitBranch: main
 - name: DADA_RefDataDocTypeTests
+  version: "1.0"
   gitServerName: SIQAGitHubMJAN
   gitUrl: https://github.com/manoj-jannu-IBM
   gitUsername: manoj-jannu-IBM
   gitBranch: main
+services:
+- serviceName: project.mjan18uscent.integrations:refTest
+  packages:
+  - name: MJAN18UScentProject
+    version: "1.0"
+  - name: DADA_RefDataDocTypeTests
+    version: "1.0"
+- serviceName: DADA_RefDataDocTypeTests.refdata:PersonRefData
+  packages:
+  - name: DADA_RefDataDocTypeTests
+    version: "1.0"
 configurationVariables:
   jdbc.SAP TxStore Pool.maxConns: "10"
   jdbcfunc.SAPTxStore.failFastMode: false
